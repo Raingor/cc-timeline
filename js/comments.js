@@ -3,17 +3,8 @@
 
     const API_BASE = (window.LOVE_PROJECT_API_BASE || 'https://api.sz-hrhb.com').replace(/\/$/, '');
     const API_URL = API_BASE + '/v1/love-project/comments';
-    const PIN_KEY = 'love-project-comment-pin';
     const commentsByMemory = new Map();
     const panelsByMemory = new Map();
-
-    function getSavedPin() {
-        try { return sessionStorage.getItem(PIN_KEY) || ''; } catch (_) { return ''; }
-    }
-
-    function savePin(pin) {
-        try { sessionStorage.setItem(PIN_KEY, pin); } catch (_) { /* session storage may be unavailable */ }
-    }
 
     async function readError(response) {
         try {
@@ -84,28 +75,9 @@
             submit.disabled = true;
             status.textContent = '发送中…';
             try {
-                let pin = getSavedPin();
-                if (!pin) {
-                    pin = window.prompt('请输入双方共用的评论 PIN：') || '';
-                    if (!pin) {
-                        status.textContent = '已取消发送';
-                        return;
-                    }
-                }
-
-                let response = await postComment(memoryId, author.value, value, pin);
-                if (response.status === 401) {
-                    savePin('');
-                    pin = window.prompt('PIN 不正确或已失效，请重新输入：') || '';
-                    if (!pin) {
-                        status.textContent = '已取消发送';
-                        return;
-                    }
-                    response = await postComment(memoryId, author.value, value, pin);
-                }
+                const response = await postComment(memoryId, author.value, value);
                 if (!response.ok) throw new Error(await readError(response));
 
-                savePin(pin);
                 const body = await response.json();
                 const comments = commentsByMemory.get(memoryId) || [];
                 comments.push(body.comment);
@@ -123,12 +95,11 @@
         return section;
     }
 
-    function postComment(memoryId, author, text, pin) {
+    function postComment(memoryId, author, text) {
         return fetch(API_URL, {
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json',
-                'X-Love-Project-Pin': pin
+                'Content-Type': 'application/json'
             },
             body: JSON.stringify({ memory_id: memoryId, author, text })
         });
