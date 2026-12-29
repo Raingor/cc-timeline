@@ -1200,6 +1200,174 @@ const timelineData = [
             "images/october_weekends/IMG_4279.webp"
         ],
         "special": false
+    },
+    {
+        "id": 144,
+        "date": "2026年11月7日",
+        "title": "拼豆记录（待确认）",
+        "content": "11月下旬开始，进入了小榄时间～。照片里记录了拼豆的过程、拼好的成品，还有户外的留影。文档把这段活动写在11月下旬，但这组照片的拍摄日期是11月7日，具体对应哪一次活动待确认。",
+        "images": [
+            "images/november_december/IMG_8630.webp",
+            "images/november_december/IMG_8635.webp",
+            "images/november_december/IMG_8637.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 145,
+        "date": "2026年11月8日",
+        "title": "咖啡与看剧（待确认）",
+        "content": "我们拼了豆，一边喝咖啡一边看电视剧，也是很舒服的～。这组照片没有完整 EXIF，且文档写在11月下旬，具体日期和是否与上一组照片为同一次活动待确认。",
+        "images": [
+            "images/november_december/IMG_8646.webp",
+            "images/november_december/IMG_8647.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 146,
+        "date": "2026年11月14日",
+        "title": "金沙洲日常与夜游船",
+        "content": "11月上半月的周末，我们都在广州，第一个周末，我们还在金沙洲里面进行daily walk. 一早起身就带CC去品尝金沙洲的一间「友一间寿司」，模式和寿司郎一样，都是一个小桌，自己点，发现其实都不比寿司郎差。然后，我们去饮喜茶的新品，喜茶联名合味道，虽然外观怪怪地，但系味道又确实好怪怪的，感觉亏了一大半。最有趣还是夜晚和CC坐上金沙洲夜游船，一边吹着江风，直接去到万象城，在船上看到万象城的夜景灯光真的很漂亮～。文档原文写的是第一个周末，这组照片的 EXIF 是11月14日，先按照片日期记录，不强行断定活动周末。",
+        "images": [
+            "images/november_december/IMG_4507.webp",
+            "images/november_december/IMG_4517.webp",
+            "images/november_december/IMG_4525.webp",
+            "images/november_december/IMG_4533.webp",
+            "images/november_december/IMG_8788.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 147,
+        "date": "2026年11月15日",
+        "title": "十一月上半月的吃吃吃",
+        "content": "感觉11月上半月我们都在吃吃吃，去吃了荔湾路的店名「喜糖」的煎面和喇沙，又去吃鱼蛋粉，喝早茶是必备的了。照片的 EXIF 是11月15日，具体每一道食物对应哪一次吃饭不再额外推断。",
+        "images": [
+            "images/november_december/IMG_8833.webp",
+            "images/november_december/IMG_8842.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 148,
+        "date": "2026年11月24日",
+        "title": "小榄时间与菊花展前奏",
+        "content": "11月下旬开始，进入了小榄时间～，11月24号，小榄镇迎来了菊花展，非常的热闹，我们没有第一日就进去，因为花没有开得很厉害，而且人太多了，进去后可能呼吸也困难，所以我们选择了去周边，我们拼了豆，一边喝咖啡一边看电视剧，也是很舒服的～。",
+        "images": [],
+        "special": false
+    },
+    {
+        "id": 149,
+        "date": "2026年12月4日",
+        "title": "双方家长第一次见面",
+        "content": "第一周，我们就已经安排了双方家长见面了，也即是CC的家人，和我家人一起在小榄的百汇时代广场的花城酒店里，进行午餐，一起碰面，我载着我家人的时候，一路上还是很紧张的，不知道如何主持整个局面，怕会尴尬。不过幸运的是，我感觉到我家人还是很支持我的，并不会让我觉得尴尬。我们中午吃饭的时候都是显得很自然的介绍了双方的家人，也很自然的就聊起来了，场景也是让我和CC都显得没有那么的紧张，整体感觉都是不错的～。后面我带着我家人一起去了CC的家里坐了下，聊了会，然后就和他们一起去菊花展了，可惜天公不作美，天下起了小雨。虽然下着雨，菊花展里面还是很多人～，我们也在里面不知不觉逛了也有3个小时了，一边聊一边逛，最后在傍晚的时候，我们在菊花展门口那里一起拍了个大合照～，这一天紧张又刺激的一天，也是圆满结束啦！这次双方家长见面也是一次新的突破和推进！",
+        "images": [
+            "images/november_december/IMG_9470.webp",
+            "images/november_december/IMG_9482.webp"
+        ],
+        "special": true
+    },
+    {
+        "id": 150,
+        "date": "2026年12月6日",
+        "title": "菊花展里的两人合影（待确认）",
+        "content": "第二周，我和CC单独重新去了菊花展里，这组照片记录了我们两个人在菊花展里的合影。文档写的是第二周，但照片 EXIF 是12月6日，和周次存在差异，具体活动日待确认。",
+        "images": [
+            "images/november_december/IMG_4903.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 151,
+        "date": "2026年12月12日",
+        "title": "第二次逛菊花展",
+        "content": "第二周，我和CC单独重新去了菊花展里，我们各种合照，还喝了里面的咖啡，纯享受了待在里面的一天。",
+        "images": [
+            "images/november_december/IMG_9679.webp",
+            "images/november_december/IMG_9680.webp",
+            "images/november_december/IMG_9688.webp",
+            "images/november_december/IMG_9700.webp",
+            "images/november_december/IMG_5033.webp",
+            "images/november_december/IMG_5073.webp",
+            "images/november_december/IMG_5078.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 152,
+        "date": "2026年12月（第三周）",
+        "title": "带 CC 去见亲戚",
+        "content": "第三周，我带着CC上东莞去了，带她去见我这边的亲戚，我爸那边的兄弟，让亲戚都见一下我的女朋友，也是让他们认定一下，这个就是我喜欢的人～。本批照片里没有能确认属于东莞见亲戚的画面，所以先保留文字，不硬配图片。",
+        "images": [],
+        "special": false
+    },
+    {
+        "id": 153,
+        "date": "2026年12月20日",
+        "title": "从广州万象城走到太古里",
+        "content": "次日，我们终于是去了广州的万象城，在万象城，惊叹了下人之多～，哪里都是人的感觉，最大的问题出现了，男厕没有排队，女厕排队严重，实在没办法了，我们只好开始往太古里那边走了，原本我们的计划也有去那边的，所以我们也是往那边撤了，中途我们还看到有指示牌写着厕所的，可是里面太黑暗了，我们看到也怕，简陋的好像在村子里面的，索性我们直接奔着去太古里里面找厕所了，一路走着的时候看到江的的对面被太阳晒的金黄的，难得一见的太阳了，因为整个月都太冷了，很少看到太阳，既然能看到太阳证明离太古里确实不远了，太阳就像希望一样，分散了下注意力。",
+        "images": [
+            "images/november_december/IMG_9958.webp",
+            "images/november_december/IMG_9964.webp",
+            "images/november_december/IMG_9969.webp",
+            "images/november_december/IMG_9971.webp",
+            "images/november_december/IMG_9975.webp",
+            "images/november_december/IMG_9976.webp",
+            "images/november_december/IMG_9979.webp",
+            "images/november_december/IMG_9980.webp",
+            "images/november_december/IMG_5179.webp",
+            "images/november_december/IMG_5182.webp",
+            "images/november_december/IMG_9991.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 154,
+        "date": "2026年12月20日",
+        "title": "太古里的麦当劳与圣诞氛围",
+        "content": "最后还是在太古里里面迅速找到了厕所，里面厕所比万象城的厕所好多了～。我们后面还去了太古里的麦当劳，附近都是圣诞节的氛围，这个麦当劳刚开业，也是总部，所以我们也有计划来这里，也给CC拍了照片，这女生太可爱了～",
+        "images": [
+            "images/november_december/IMG_9985.webp",
+            "images/november_december/IMG_9989.webp",
+            "images/november_december/IMG_9994.webp",
+            "images/november_december/IMG_9995.webp",
+            "images/november_december/IMG_9996.webp",
+            "images/november_december/IMG_9997.webp",
+            "images/november_december/IMG_9998.webp",
+            "images/november_december/IMG_0006.webp",
+            "images/november_december/IMG_0010.webp",
+            "images/november_december/IMG_0016.webp",
+            "images/november_december/IMG_0017.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 155,
+        "date": "2026年12月27日",
+        "title": "康公屿的意大利餐厅",
+        "content": "第四周，这周我们在小榄果，这时候圣诞节是已经过了，我们中午不知道吃什么，听到CC说想吃披萨，这时候我们在樱花里街道上看到一个意大利餐馆，可是从美团上看上去好像一般般，我就想起小榄的康公屿里面有一家意大利餐厅，我们就咻咻咻的开着车去了，之前我们都是经过，看着很高级的样子，当然后面进去后发现确实蛮有氛围的，我们就在意大利餐厅里～，吃了个意大利餐，有披萨、有5分熟牛排、还有个沙拉，全是handmake,既有氛围又有美食，突然的一个漂亮饭，也算是弥补了圣诞节没有一起吃圣诞大餐的遗憾～，不留遗憾！",
+        "images": [
+            "images/november_december/IMG_5283.webp",
+            "images/november_december/IMG_5284.webp",
+            "images/november_december/IMG_5285.webp",
+            "images/november_december/IMG_0145.webp",
+            "images/november_december/IMG_0147.webp",
+            "images/november_december/IMG_0148.webp"
+        ],
+        "special": false
+    },
+    {
+        "id": 156,
+        "date": "2026年12月27日",
+        "title": "节庆夜晚的照片（待确认地点）",
+        "content": "这天晚上，我们还留下了几张节庆氛围里的照片。具体地点和发生的事情暂不从图片推断，等确认后再补充。",
+        "images": [
+            "images/november_december/IMG_5291.webp",
+            "images/november_december/IMG_0159.webp",
+            "images/november_december/IMG_0162.webp"
+        ],
+        "special": false
     }
 ];
 
@@ -1229,13 +1397,13 @@ function parseDateForSort(dateStr) {
 
 /** 获取月份对应的 emoji */
 function getMonthEmoji(month) {
-    const map = { 3: '🌸', 4: '🌿', 5: '☀️', 6: '💕', 7: '🌙', 8: '🎂', 9: '🎁', 10: '🍁' };
+    const map = { 3: '🌸', 4: '🌿', 5: '☀️', 6: '💕', 7: '🌙', 8: '🎂', 9: '🎁', 10: '🍁', 11: '🍂', 12: '❄️' };
     return map[month] || '📅';
 }
 
 /** 获取月份中文名 */
 function getMonthName(month) {
-    const map = { 3: '三月·初遇', 4: '四月·热恋', 5: '五月·情深', 6: '六月·升温', 7: '七月·盛夏', 8: '八月·甜蜜', 9: '九月·相守', 10: '十月·同行' };
+    const map = { 3: '三月·初遇', 4: '四月·热恋', 5: '五月·情深', 6: '六月·升温', 7: '七月·盛夏', 8: '八月·甜蜜', 9: '九月·相守', 10: '十月·同行', 11: '十一月·相伴', 12: '十二月·圆满' };
     return map[month] || `${month}月`;
 }
 
