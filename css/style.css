@@ -355,7 +355,7 @@ body::before {
 .main-content {
     position: relative;
     z-index: 2;
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 0 20px;
 }
@@ -440,7 +440,7 @@ body::before {
 .timeline-item {
     position: relative;
     width: 50%;
-    padding: 0 40px 45px;
+    padding: 0 24px 45px;
     opacity: 0;
     transform: translateY(40px) scale(0.97);
     transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
@@ -540,7 +540,7 @@ body::before {
 .timeline-card {
     background: var(--bear-surface);
     border-radius: var(--radius-md);
-    padding: 28px;
+    padding: 24px;
     box-shadow: var(--shadow-xs);
     transition: all 0.4s var(--ease-out);
     border: 2.5px solid transparent;
