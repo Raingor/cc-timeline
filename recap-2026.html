@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="小叶和 CC 的 2026 年度回顾：从三月初遇到十二月团圆。">
+    <title>2026 · 和你一起的这一年</title>
+    <link rel="icon" href="images/joke-bear.webp" type="image/webp">
+    <link rel="stylesheet" href="css/recap.css">
+    <script src="js/timeline-data.js" defer></script>
+    <script src="js/recap-2026.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#chapters">跳到年度时间轴</a>
+    <header class="masthead frame">
+        <a class="text-link" href="index.html">← 完整时间轴</a>
+        <span class="eyebrow">小叶 &amp; CC <span aria-hidden="true">/</span> 年度纪念册</span>
+    </header>
+    <main>
+        <section class="cover frame" aria-labelledby="cover-title">
+            <div class="cover-copy">
+                <p class="eyebrow cover-label">VOL. 01 <span aria-hidden="true">/</span> 2026</p>
+                <h1 id="cover-title">和你一起的<br>这一年<span>。</span></h1>
+                <p class="intro">从三月的夜风，到十二月的合照。<br>把想再记一遍的小事，按月份装订起来。</p>
+                <a class="button-link" href="#chapters">翻开这一年 <span aria-hidden="true">↓</span></a>
+            </div>
+            <figure class="cover-photo">
+                <img src="images/october_weekends/IMG_7975.webp" alt="深圳湾海边，云层下透出一线金色日光" fetchpriority="high">
+                <figcaption><span>2026.10.24 · 深圳湾</span><span class="eyebrow">卷首照片</span></figcaption>
+            </figure>
+        </section>
+
+        <div class="frame">
+            <dl class="year-notes" aria-label="年度记录概览" hidden>
+                <div><dt>收进册子的月份</dt><dd id="month-total"></dd></div>
+                <div><dt>原时间轴归档</dt><dd id="memory-total"></dd></div>
+                <div><dt>故事从这天开始</dt><dd id="first-date"></dd></div>
+            </dl>
+            <section id="chapters" class="chapters" aria-labelledby="chapters-title">
+                <header class="chapters-heading">
+                    <p class="eyebrow">01 — 10 <span aria-hidden="true">/</span> 月份索引</p>
+                    <h2 id="chapters-title">这一年，慢慢翻</h2>
+                    <nav id="month-index" class="month-index" aria-label="跳转到月份" hidden></nav>
+                </header>
+                <p id="recap-status">正在打开纪念册……</p>
+                <noscript><p>年度时间轴需要 JavaScript。你仍可以<a href="index.html">返回纪念册首页</a>。</p></noscript>
+                <ol class="chapter-list" id="chapter-list" aria-label="2026 年度回顾时间轴"></ol>
+            </section>
+            <section class="postscript" aria-labelledby="postscript-title">
+                <p class="eyebrow">年末留白 <span aria-hidden="true">/</span> 小叶 &amp; CC</p>
+                <h2 id="postscript-title">明年，也慢慢走。</h2>
+                <p>继续去想去的地方，吃想吃的饭。也继续把那些没什么特别的好日子，记下来。</p>
+                <a class="text-link" href="index.html">回到完整时间轴 <span aria-hidden="true">↗</span></a>
+            </section>
+        </div>
+    </main>
+    <footer class="frame colophon">
+        <span class="eyebrow">小叶 &amp; CC <span aria-hidden="true">/</span> 2026</span>
+        <a class="text-link" href="#top">回到封面 ↑</a>
+    </footer>
+
+    <template id="chapter-template">
+        <li class="chapter">
+            <div class="chapter-marker" aria-hidden="true"></div>
+            <article class="chapter-card">
+                <div class="chapter-copy">
+                    <p class="eyebrow chapter-month"></p>
+                    <h3></h3>
+                    <p class="chapter-story"></p>
+                    <ul class="story-links" aria-label="对应的原故事"></ul>
+                </div>
+                <figure class="chapter-photo">
+                    <img loading="lazy" decoding="async" alt="">
+                    <figcaption></figcaption>
+                </figure>
+            </article>
+        </li>
+    </template>
+</body>
+</html>

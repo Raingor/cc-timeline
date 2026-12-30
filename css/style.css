@@ -333,6 +333,26 @@ body::before {
     letter-spacing: 0.5px;
 }
 
+.hero-recap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 249, 242, 0.55);
+    border-radius: var(--radius-full);
+    background: var(--bear-cream);
+    color: var(--bear-brown-dark);
+    font-size: 0.87rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.hero-recap:hover,
+.hero-recap:focus-visible {
+    background: var(--bear-honey-light);
+}
+
 /* Hero 波浪分割 - 更柔和 */
 .hero-wave {
     position: absolute;
@@ -446,9 +466,14 @@ body::before {
     transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
 }
 
-.timeline-item.visible {
+.timeline-item.visible,
+.timeline-item:target {
     opacity: 1;
     transform: translateY(0) scale(1);
+}
+
+.timeline-item:target {
+    transition: none;
 }
 
 .timeline-item:nth-child(odd) {

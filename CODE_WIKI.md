@@ -194,7 +194,7 @@ CSS 变量定义于 `:root`,核心配色:
 
 ## 五、数据结构
 
-两个视图共享同一数据结构 `timelineData`,但分别在各自 JS 中各保留一份副本。
+首页时间轴与 `recap-2026.html` 共用 [js/timeline-data.js](js/timeline-data.js) 中的 `timelineData`。旧书本视图 `book.html` 仍读取 `js/book.js` 内的独立副本。
 
 ### timelineData 条目结构
 
@@ -352,9 +352,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ```
 index.html
-  ├── css/style.css      (样式)
-  └── js/main.js         (数据 + 逻辑)
-        └── images/*     (照片资源,路径写死在 timelineData)
+  ├── css/style.css        (样式)
+  ├── js/timeline-data.js  (共享数据 → images/*)
+  └── js/main.js           (渲染与交互)
 ```
 
 #### 纪念册视图
@@ -368,7 +368,7 @@ book.html
 
 ### 数据耦合点
 
-`timelineData` 在 [main.js](file:///Users/raingor_ye/wwwroot/CC/love-project/js/main.js#L9) 与 [book.js](file:///Users/raingor_ye/wwwroot/CC/love-project/js/book.js#L11) 中**各存一份副本**,内容应保持一致。新增回忆时需同步两处(见 [扩展指南](#十扩展与维护指南))。
+[年度回顾](recap-2026.html) 读取共享数据，仅在 [js/recap-2026.js](js/recap-2026.js) 维护月度文案和选篇 ID，并通过 `index.html#memory-ID` 链接到首页原故事，不复制原条目。
 
 ### 浏览器 API 依赖
 
@@ -458,7 +458,7 @@ python3 -m http.server 8000
 
 ### 新增一条回忆
 
-1. 在 [main.js](file:///Users/raingor_ye/wwwroot/CC/love-project/js/main.js#L9) 的 `timelineData` 数组追加条目,遵循 [数据结构](#五数据结构)。
+1. 在 [js/timeline-data.js](js/timeline-data.js) 的 `timelineData` 数组追加条目，遵循 [数据结构](#五数据结构)。
 2. **同步**在 [book.js](file:///Users/raingor_ye/wwwroot/CC/love-project/js/book.js#L11) 的 `timelineData` 追加相同条目(注意:book.js 的 content 为纯文本,不带 emoji)。
 3. 将照片放入 `images/`,按命名约定(`月_日_描述.webp`)。
 4. 照片需转为 **webp** 格式(项目约定)。
@@ -474,7 +474,7 @@ python3 -m http.server 8000
 
 ### 注意事项
 
-- **数据一致性**:两份 `timelineData` 需手动同步,改一处勿忘另一处。
+- **数据一致性**：首页和年度回顾使用同一份 `timelineData`；如需更新旧书本视图，另行维护 `js/book.js`。
 - **图片路径**:均为相对路径 `images/...`,移动文件时需同步更新。
 - **日期格式**:`date` 必须含"月"字,否则 `extractMonth` 返回 null,该条目会落入未知月份分组。
 - **特殊纪念日**:`special: true` 在时间轴表现为红点脉冲 + 红色卡片;在纪念册表现为「特别篇」封面式页面。

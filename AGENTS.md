@@ -12,7 +12,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 ## 内容管理
 
-编辑 `js/main.js` 中的 `timelineData` 数组来管理纪念日内容：
+编辑 `js/timeline-data.js` 中的 `timelineData` 数组来管理纪念日内容，首页与年度回顾共用此数据。`js/recap-2026.js` 通过回忆 ID 挑选年度篇章，不复制原故事：
 
 ```javascript
 {
@@ -20,7 +20,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
     date: '2023年9月1日',
     title: '相遇',
     content: '描述文字...',
-    images: ['images/photo.jpg'], // 无图片则留空数组 []
+    images: ['images/photo.webp'], // 无图片则留空数组 []
     special: true // 特殊纪念日（红色高亮）
 }
 ```
@@ -29,10 +29,14 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 ```
 /love-project
-├── index.html       # 主页面
-├── css/style.css    # 样式（哆啦A梦蓝白红配色）
-├── js/main.js       # 时间轴数据和交互逻辑
-└── images/          # 用户照片目录
+├── index.html          # 主页面
+├── recap-2026.html     # 2026 年度回顾
+├── css/style.css       # 首页样式
+├── css/recap.css       # 年度回顾样式
+├── js/timeline-data.js # 首页与年度回顾共用数据
+├── js/main.js          # 首页时间轴交互
+├── js/recap-2026.js    # 年度回顾选篇与渲染
+└── images/             # 用户照片目录
 ```
 
 ## 技术细节
